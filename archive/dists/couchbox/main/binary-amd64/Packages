@@ -36,6 +36,24 @@ Description: The files addition to Couchbox OS
 
 Package: couchbox-feature-files
 Architecture: all
+Version: 12
+Priority: optional
+Section: misc
+Maintainer: Couchbox OS <memefarmerr@gmail.com>
+Installed-Size: 72
+Depends: samba
+Filename: pool/main/c/couchbox-feature-files/couchbox-feature-files_12_all.deb
+Size: 15464
+MD5sum: a146654966696d59e9a7dcfd470d3fdf
+SHA1: 434e38f8db95797014eeca8a4fca7d88752d1bd5
+SHA256: b4fa500a98368a0d29f9fbcd1cbfc81edf70823d583975dab1683211c5e41624
+SHA512: feb1660d4e6599ef976abcd4bdb309262761b7602d9b75ee27ae7e1f2d22d5f0f27890fa02f46cb8e52450c4fead59a9497ed21d501abd6249beb4641a95e5a2
+Description: The files addition to Couchbox OS
+ An addition that arrives on its own, with a version of its own, rather than
+ travelling inside the package that carries the operating system.
+
+Package: couchbox-feature-files
+Architecture: all
 Version: 1
 Priority: optional
 Section: misc
@@ -3400,6 +3418,28 @@ MD5sum: efa868f4a769d45d48d9a2d8a28340c0
 SHA1: db68ec4b879f6b67e38f037c06b3756a5e484814
 SHA256: d76fefaf19ba6d104414c749726ff727a37e3eec555d3be5c08c3ad63ebea606
 SHA512: 92261af45e5e9303143a12eb1355657891d95c4229063741baaa204ad0b7d19476215c441eae230ca52d93531e87589f3fb188398cf0e62a45de5c92482f576a
+Description: the Couchbox dashboard, its guide, its wrappers and its applications
+ The dashboard is the shell of a Couchbox OS machine: the session starts it, it
+ lists what the machine can play, and it starts applications through stable
+ wrappers. This package carries the dashboard, the guide that listens for the
+ guide key, the launcher wrappers, the store and the settings, and the catalogue
+ of optional applications they read.
+
+Package: couchbox-shell
+Architecture: all
+Version: 1.1.2+git644.g6809503
+Priority: optional
+Section: misc
+Maintainer: Couchbox OS <memefarmerr@gmail.com>
+Installed-Size: 3176
+Depends: python3, xdotool, unclutter
+Recommends: iso-codes
+Filename: pool/main/c/couchbox-shell/couchbox-shell_1.1.2+git644.g6809503_all.deb
+Size: 951200
+MD5sum: 7586bee6f2cc465979275c05af1c1655
+SHA1: 013189497ad22d8fa21aea17f444d8b4d525868a
+SHA256: cb2d4a696413a5b0a34b20a17a8a2be287c934e5fc9b2ba3139ccfe70665c51e
+SHA512: 255ff819448c3b996495a33895f9fd882a17b1aafb5157239d1b81fb7e384960e48aed92c6448b71943f59b6563fed01bf35e0ca9b120fcb559129a5be86991c
 Description: the Couchbox dashboard, its guide, its wrappers and its applications
  The dashboard is the shell of a Couchbox OS machine: the session starts it, it
  lists what the machine can play, and it starts applications through stable

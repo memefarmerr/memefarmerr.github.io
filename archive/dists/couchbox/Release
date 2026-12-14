@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: couchbox
 Components: main
-Date: Mon, 14 Dec 2026 04:25:48 +0000
+Date: Mon, 14 Dec 2026 09:02:06 +0000
 Label: Couchbox OS
 Origin: Couchbox OS
 Suite: couchbox
 MD5Sum:
- 7881104e6470b523b030d94823c34764              150 Release
- fb93bb0f2233b74244f57067204ddead           168170 main/binary-amd64/Packages
- b99f97926d99c6e0cfc61081fde346ed            32286 main/binary-amd64/Packages.gz
+ 0f1e4af082281e39490fb28d9220130e              150 Release
+ 122eb03589f49fcb066ce30d0d0f5536           169989 main/binary-amd64/Packages
+ dd236f91a12062c21d130682fb4e0f71            32668 main/binary-amd64/Packages.gz
 SHA1:
- 299a6dd9090fddf02b1d26b436bd018d1bbceb20              150 Release
- a7209abfa6f4cc83e78feb1ea5c1cba157e872b4           168170 main/binary-amd64/Packages
- 60397c7dde5ddac53b36eed5599e959ed636eefb            32286 main/binary-amd64/Packages.gz
+ 019ba8d88d908501eb827c2cbe3143303423e34c              150 Release
+ 1fc03516f50c80e296536ff4756b9e7128ef888b           169989 main/binary-amd64/Packages
+ 88cac6327a53343dfc919792df9fdc98b8fb1dad            32668 main/binary-amd64/Packages.gz
 SHA256:
- 7d7e54a611ae6646e809da04786602081d43fa60354a65fd43d25f86bc024b99              150 Release
- e454a8b16c70932df2a5e33470faf569d2c54857eb0dcb4385f30ebd7db86970           168170 main/binary-amd64/Packages
- 0c2b0bd4bb04c7ebc7eafab5f04a6adff107c2e2d3c53eec127e83a33e9f8e43            32286 main/binary-amd64/Packages.gz
+ f7ea8448b311fad4976c92b2f2fa7e21ee9ec2efd7c40a9bb5bdb9e4944170a9              150 Release
+ 386810e33962a2ad8f395058c4f0b11f9ae24555c4d6c2376dda8010748812a8           169989 main/binary-amd64/Packages
+ 8acfe3a16d2cf0268755c12fc5849c7acd9d710a3720330a94f63fe047165d31            32668 main/binary-amd64/Packages.gz
 SHA512:
- 9a806b8566e06375a69db2a42a7d6cd63ba9d8f58ac22fd413a83edf83037204ce1b3468911f81afb5d6138aa072eadbec4ef5a4fb97b9a865f172ed555da394              150 Release
- 23f8a1e5324bb73cfd144da67e42a3326aad37f07a8ce18dde3fb19d555342c8d06366422e0065eb6faf7816c7924949a59e49f1e62615f83097f97bbcd208ec           168170 main/binary-amd64/Packages
- ba9863ad8c4f39d842e15703dd8672a28aa815c00def23b36f2c674276e29ed508ed9b2fc761b4de71a73679fef0a2a3e9f06977fe25ae9b31a241a2d02dc4be            32286 main/binary-amd64/Packages.gz
+ b1ebfdc1f0f8b770c2cf12fecad954eda54b336786a2bf4b1792bafcacf3976c3033464baece2e6f56cc64570a848259aa4e9e495465b40c56b52e9d98573ae0              150 Release
+ 585ddb34a19642be08dd12cc676074eae7f30b66f7bbf3e8ce33c45b0b622ff89986feb1ca50d17c7977ae394cd3d368abbdf9a4e416bcbca9b67f76b923d0b5           169989 main/binary-amd64/Packages
+ 155a4ee5120b707f27e65b427f0af465dbc331f9cd54ec36413626f5e2f113a2fb5bb9058b754488d80720e9be5d1242abfb5da4e2d5ff6a49a1df0c660717d6            32668 main/binary-amd64/Packages.gz
