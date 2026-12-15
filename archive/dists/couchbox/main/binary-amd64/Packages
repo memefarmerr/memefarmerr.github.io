@@ -3449,6 +3449,28 @@ Description: the Couchbox dashboard, its guide, its wrappers and its application
 
 Package: couchbox-shell
 Architecture: all
+Version: 1.1.2+git646.g3ea38cd
+Priority: optional
+Section: misc
+Maintainer: Couchbox OS <memefarmerr@gmail.com>
+Installed-Size: 3176
+Depends: python3, xdotool, unclutter
+Recommends: iso-codes
+Filename: pool/main/c/couchbox-shell/couchbox-shell_1.1.2+git646.g3ea38cd_all.deb
+Size: 951496
+MD5sum: 60bca821a189e112e857b71b3753fc84
+SHA1: ecbfdb8172cae7f35dd98dcb8e5d1feea02e8a0b
+SHA256: f5a0fca94e527ccae52e45f09b6e43398baeacbff2e1830c47a0c942dd92d057
+SHA512: aa5df88c0c8f75cbc249fc9169a5433aa95bd10422bc6b1dea6f8ec43b104441665a3e7eafa710173ef866a23c9a83a3393ec3c889b71e5936acbdb681dea0fd
+Description: the Couchbox dashboard, its guide, its wrappers and its applications
+ The dashboard is the shell of a Couchbox OS machine: the session starts it, it
+ lists what the machine can play, and it starts applications through stable
+ wrappers. This package carries the dashboard, the guide that listens for the
+ guide key, the launcher wrappers, the store and the settings, and the catalogue
+ of optional applications they read.
+
+Package: couchbox-shell
+Architecture: all
 Version: 1.1.2
 Priority: optional
 Section: misc
